@@ -1,0 +1,10 @@
+venv - to create virtual environment separate from global environment
+
+pip - to install packages
+
+requirements.txt - to list packages
+
+pyenv - to manage python versions automatically
+
+solutions to all above
+uv
